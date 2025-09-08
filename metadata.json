@@ -1,0 +1,5 @@
+{
+  "name": "Illustration Variation Generator",
+  "description": "Upload an illustration or avatar, provide multiple text-based prompts for adjustments, and generate creative variations using the Gemini 2.5 flash image model.",
+  "requestFramePermissions": []
+}
